@@ -1,7 +1,4 @@
-Start at 2026_12_06 22:25
-End at 2026_12_07 00:10
-
-Temps : 1h30
+Temps : 1h44
 
 Lancer : `python3 build.py`
 (Python3.9+) et rien a installer.
@@ -53,5 +50,4 @@ Résultat : 3 335 objets (1022 sections en lignes, 2313 stations en points), env
 
 ## 6 Etapes faites avec LLM et manuellement
 - Claude : recherche et analyse des sources, écriture du script ('build.py') et "trafic35/"mise en forme du fichier
-- Notes d'exploration générée par claude
 - Etapes manuelle : amélioration du script décision forme de sortie du fichier geojson, agrégation de données, choix des 2 sources, rédaction du README et relecture du code, rédaction du gitignore et création du dépot
