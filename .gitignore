@@ -1,0 +1,7 @@
+# Données téléchargées (lourdes, retéléchargées par le script) et fichier produit
+# (le brief demande de ne pas mettre le GeoJSON final dans le dépôt)
+data/
+out/
+
+__pycache__/
+*.pyc
